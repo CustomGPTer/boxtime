@@ -37,6 +37,7 @@ BoxTime rings the bell, warns you ten seconds out and counts you back in, with t
 - **Saved timers:** As many set-ups as you like, with favourites and a home-screen widget.
 - **History and streaks:** Every session logged, with a month calendar and your day and week streaks.
 - **Share a timer:** A QR code or a small file, so a training partner has the same session.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in More > Settings > Language.
 
 ## Download the BoxTime APK
 
