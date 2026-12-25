@@ -1,7 +1,7 @@
-BoxTime 1.0.3.
+BoxTime 1.0.4
 
-- A new app icon on the phone and the watch.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- BoxTime follows your phone's language, or pick one in More > Settings > Language.
 
-`BoxTime.apk` is the phone app. `BoxTime-Watch.apk` is the Wear OS watch app.
-
-Installs over the earlier version and keeps everything.
+Nothing else has changed. Install over your current BoxTime to keep everything.
